@@ -7,14 +7,14 @@ import collections
 
 firebaseConfig={
 
- 'apiKey': "AIzaSyChv2PftNK5x4hIgTZ2KsgVEAJFndoQQvA",
- 'authDomain': "marmo-b5a4a.firebaseapp.com",
- 'databaseURL': "https://marmo-b5a4a-default-rtdb.firebaseio.com",
- 'projectId': "marmo-b5a4a",
- 'storageBucket': "marmo-b5a4a.appspot.com",
- 'messagingSenderId': "334142439303",
- 'appId': "1:334142439303:web:68cbc45e2c106bfcc35d22",
- 'measurementId': "G-DZESFLDWQB"
+ 'apiKey': "",
+ 'authDomain': "",
+ 'databaseURL': "",
+ 'projectId': "",
+ 'storageBucket': "",
+ 'messagingSenderId': "",
+ 'appId': "",
+ 'measurementId': ""
 
 };
 
